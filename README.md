@@ -9,7 +9,7 @@ recipe/pricing infrastructure gets built (see spec Section 9).
 
 - [x] Project folder + git initialized
 - [x] Landing page built (`index.html`, `styles.css`)
-- [ ] Tally form created and embedded (placeholder ID in `index.html` — see below)
+- [x] Tally form created and embedded
 - [ ] Deployed to GitHub Pages
 - [ ] UTM links generated per distribution channel
 - [ ] Posted in 3-4 communities (spec Section 9, step 5)
